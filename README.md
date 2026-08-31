@@ -12,14 +12,11 @@ A full-stack enterprise inventory management platform built with **Java Spring B
 
 ## 🖼️ Screenshots
 
-> _Add 3–4 screenshots here once available: Dashboard, Products page, Sales Order creation with stock validation, and Swagger docs._
-
-Show Image
-Show Image
-Show Image
-
-
----
+![Dashboard](screenshots/dashboard.png)
+![Products](screenshots/products.png)
+![Purchase Orders](screenshots/purchase-orders.png)
+![Sales Order Validation](screenshots/sales-order-validation.png)
+![Swagger Docs](screenshots/swagger.png)
 
 ## 📖 Overview
 
